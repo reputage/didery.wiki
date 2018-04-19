@@ -6,3 +6,5 @@
 * Servers can be configured to relay updates to other registered servers using RAET or Server Sent Events
 * Project will be open source
 * Project should be pypi compatible
+* Server will have an admin UI
+* Server will have a client UI
