@@ -18,5 +18,8 @@
 * Build tab to display server status
 
 ## Client Library
-* Build client library for using the service. Should handle validating from multiple servers
-* Client is responsible for broadcasting updates to all servers
+* Build two client libraries for using the service
+* Frontend client library written in javascript or Transcrypt
+* Command line client for accessing the service
+* Clients should handle validating from multiple servers
+* Clients are responsible for broadcasting updates to all servers
