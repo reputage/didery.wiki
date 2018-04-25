@@ -18,8 +18,12 @@
 * Build tab to display server status
 
 ## Client Library
-* Build two client libraries for using the service
-* Frontend client library written in javascript or Transcrypt
-* Command line client for accessing the service
+* Build a python client library for using the service
+* Build a frontend wrapper in Transcrypt for the python client library
+* Build command line wrapper for the python client library
 * Clients should handle validating from multiple servers
 * Clients are responsible for broadcasting updates to all servers
+* Use a JSON config file to get the validation server list
+* User will decide what a majority consensus is
+* Use bluepea's json file management code for config file
+* Command line wrapper should use the Click library for the cli
