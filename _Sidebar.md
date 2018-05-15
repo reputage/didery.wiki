@@ -1,6 +1,8 @@
 * ### [Home](https://github.com/reputage/didery/wiki)
 * ### [Installation](https://github.com/reputage/didery/wiki/Installation)
 * ### [API](https://github.com/reputage/didery/wiki/API)
+  * [Signature Headers](https://github.com/reputage/didery/wiki/API#signature-header)
+  * [Replay Attacks](https://github.com/reputage/didery/wiki/API#replay-attack-prevention)
   * [Rotation History](https://github.com/reputage/didery/wiki/API#key-rotation-history)
     * [POST /history](https://github.com/reputage/didery/wiki/API#add-rotation-history)
     * [PUT /history/{did}](https://github.com/reputage/didery/wiki/API#rotation-event)
