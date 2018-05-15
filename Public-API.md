@@ -77,6 +77,30 @@ Signature: signer="B0Qc72RP5IOodsQRQ_s4MKMNe0PIAqwjKsBl4b6lK9co2XPZHLmzQFHWzjA2P
 ## Replay Attack Prevention 
 Although all resource write requests are signed by the client and therefore can not be created by anyone other than the Keeper of the associated private key, a malicious network device could record and resend prior requests in a different order (replay attack) and thereby change the state of the database. To prevent replay attacks on requests that change data resources a client needs to authenticate in a time sensitive manner with the server.  A simple way to do this is for the client to update the *changed* date time stamp field in the resource in a monotonically increasing manner. This way any replayed but stale write requests can be detected and refused by the Server. In other words the server will deny write requests whose *changed* field date time stamp is not later than the the *changed* field value of the pre-existing resource to be updated.
 
+## Errors
+The API returns standard HTTP success or error status codes. If an error occurs, extra information about what went wrong will be encoded in the response as JSON. The various HTTP status codes we might return are listed below.
+
+### HTTP Status codes
+| Code | Title                 | Description                            |
+|------|-----------------------|----------------------------------------|
+| 200  | OK                    | The request was successful.            |
+| 201  | Created               | The resource was successfully created. |
+| 400  | Bad Request           | Bad request                            |
+| 401  | Unauthorized          | Signature(s) verification failed.      |
+| 404  | Not found             | The resource does not exist.           |
+| 50X  | Internal Server Error | An error occurred with our API.        |
+
+### Error Types
+All errors are returned in the form of JSON with a title and optional description.
+| Type                    | Description                                                 |
+|-------------------------|-------------------------------------------------------------|
+| Missing Required Field  | Error reading request body.                                 |
+| Request Error           | Could not decode the request body. The JSON was incorrect.  |
+| Malformed Query String  | Problem with the url query string.                          |
+| Validation Error        | Error validating the request body or request header values. |
+| Authorization Error     | Error validating request signatures.                        |
+| Resource Already Exists | Resource cannot be created twice.                           |
+
 API
 ===
 
