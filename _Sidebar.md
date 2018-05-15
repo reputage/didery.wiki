@@ -1,5 +1,5 @@
 * ### [Home](https://github.com/reputage/didery/wiki)
-* ### [Installation](https://github.com/reputage/didery/wiki/Installation)
+* ### [Getting Started](https://github.com/reputage/didery/wiki/Installation)
 * ### [Public API](https://github.com/reputage/didery/wiki/Public-API)
   * [Signature Headers](https://github.com/reputage/didery/wiki/Public-API#signature-header)
   * [Replay Attacks](https://github.com/reputage/didery/wiki/Public-API#replay-attack-prevention)
