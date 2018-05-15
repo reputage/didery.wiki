@@ -2,7 +2,7 @@
 
 ## Server
 * Server will provide redundant persistent backup of public key rotation events
-* Server will store one time pad encrypted private key rotation blobs for recovery
+* Server will store one time pad encrypted(otp) private key rotation blobs for recovery
 * Servers can be configured to relay updates to other registered servers using RAET or Server Sent Events
 * Project will be open source
 * Project should be pypi compatible
