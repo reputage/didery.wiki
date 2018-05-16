@@ -4,7 +4,29 @@ Requests are authenticated using HTTP Basic Auth. Provide your API key as the ba
 Alternatively you can also pass your API key as a bearer token in an Authorization header.
 
 ## Errors
+The API returns standard HTTP success or error status codes. If an error occurs, extra information about what went wrong will be encoded in the response as JSON. The various HTTP status codes we might return are listed below.
 
+### HTTP Status codes
+| Code | Title                 | Description                            |
+|------|-----------------------|----------------------------------------|
+| 200  | OK                    | The request was successful.            |
+| 201  | Created               | The resource was successfully created. |
+| 400  | Bad Request           | Bad request                            |
+| 401  | Unauthorized          | Signature(s) verification failed.      |
+| 404  | Not found             | The resource does not exist.           |
+| 50X  | Internal Server Error | An error occurred with our API.        |
+
+### Error Types
+All errors are returned in the form of JSON with a title and optional description.
+   
+| Type                    | Description                                                 |   
+|-------------------------|-------------------------------------------------------------|   
+| Missing Required Field  | Error reading request body.                                 |   
+| Request Error           | Could not decode the request body. The JSON was incorrect.  |   
+| Malformed Query String  | Problem with the url query string.                          |   
+| Validation Error        | Error validating the request body or request header values. |   
+| Authorization Error     | Error validating request signatures.                        |   
+| Resource Already Exists | Resource cannot be created twice.                           |   
 
 ## Relay Servers    
 This endpoint is just for managing the back end.  This allows you to tell the server to broadcast updates to other trusted servers.
