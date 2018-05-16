@@ -25,7 +25,6 @@ All errors are returned in the form of JSON with a title and optional descriptio
 | Request Error           | Could not decode the request body. The JSON was incorrect.  |   
 | Malformed Query String  | Problem with the url query string.                          |   
 | Validation Error        | Error validating the request body or request header values. |   
-| Authorization Error     | Error validating request signatures.                        |   
 | Resource Already Exists | Resource cannot be created twice.                           |   
 
 ## Relay Servers    
