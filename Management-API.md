@@ -1,3 +1,11 @@
+## Authentication
+Requests are authenticated using HTTP Basic Auth. Provide your API key as the basic auth username. You do not need to provide a password.
+
+Alternatively you can also pass your API key as a bearer token in an Authorization header.
+
+## Errors
+
+
 ## Relay Servers    
 This endpoint is just for managing the back end.  This allows you to tell the server to broadcast updates to other trusted servers.
 
