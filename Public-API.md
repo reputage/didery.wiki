@@ -91,7 +91,7 @@ The API returns standard HTTP success or error status codes. If an error occurs,
 | 50X  | Internal Server Error | An error occurred with our API.        |
 
 ### Error Types
-All errors are returned in the form of JSON with a title and optional description.
+All errors are returned in the form of JSON with a title and optional description.   
 | Type                    | Description                                                 |
 |-------------------------|-------------------------------------------------------------|
 | Missing Required Field  | Error reading request body.                                 |
