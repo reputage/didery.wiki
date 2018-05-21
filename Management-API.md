@@ -106,7 +106,8 @@ User-Agent: HTTPie/0.9.9
     "host_address": "127.0.0.1",
     "main": true,
     "name": "alpha",
-    "port": 7541
+    "port": 7541,
+    "uid": "1"
 }
 ```
 
