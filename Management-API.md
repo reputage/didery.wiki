@@ -37,7 +37,7 @@ __host_address__ - [string] ip address of server. *Required*
 __port__ - [integer] server port to use. *Required*   
 __name__ - [string] name for the server. *Required*   
 __main__ - [boolean] The main parameter, if True, will allow that RoadStack to accept a vacuous join handshake from another RoadStack.  
-__changed__ - [date string]  date string for preventing replay attacks *Required*  
+__changed__ - [ISO date string]  date string for preventing replay attacks *Required*  
 
 ##### Request   
 http POST localhost:8000/relay host_address="127.0.0.1" port=7541 name="alpha" main=true changed="2000-01-01T00:00:00+00:00"
@@ -86,7 +86,7 @@ __host_address__ - [string] ip address of server. *Required*
 __port__ - [integer] server port to use. *Required*   
 __name__ - [string] name for the server. *Required*   
 __main__ - [boolean] The main parameter, if True, will allow that RoadStack to accept a vacuous join handshake from another RoadStack.  
-__changed__ - [date string]  date string for preventing replay attacks *Required*  
+__changed__ - [ISO date string]  date string for preventing replay attacks *Required*  
 
 
 ##### Request   
