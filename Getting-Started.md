@@ -64,4 +64,4 @@ $ cd /path/to/didery/src/didery/static/
 $ npm run-script prep-tests
 $ npm test
 ```
-Running these tests prior to hosting the server helps ensure that everything in didery is working properly.
+Running these tests prior to hosting the server helps ensure that everything in your copy of didery is working properly.
