@@ -13,8 +13,9 @@ $ sudo apt install npm
 ```
 Then run these commands:
 ```
-cd /path/to/didery/src/didery/static/
-npm install
+$ cd /path/to/didery/src/didery/static/
+$ npm install
+$ npm run-script transcrypt
 ```
 
 A common issue with running the software is that your system doesn't have libsodium 13 or greater installed. Run these commands and try again:
@@ -36,7 +37,7 @@ $ sudo make install
 Hosting The Server
 ==================
 
-The didry micro web service is run via the didery daemon that is installed with the pip3 install above.
+The didery micro web service is run via the didery daemon that is installed with the pip3 install above.
 
 To run the daemon, execute the following from the command line after first changing the -f argument to point to the appropriate location on your disk.
 
@@ -46,6 +47,21 @@ $ didery -f /path/to/didery/src/didery/flo/main.flo -b didery.core
 After running the command a WSGI compatible [Valet](https://github.com/ioflo/ioflo/blob/master/ioflo/aio/http/serving.py) server will have been spun up to listen for web requests on port 8080.
 
 You can manage the backend from your browser by going to:
-```http
-localhost:8080
 ```
+http://localhost:8080
+```
+
+Testing
+=======
+
+There are two sets of unit tests included in the project. The first of which tests the didery backend and can be run using the command:
+```
+$ pytest --ignore=src/didery/static/
+```
+The second tests the didery frontend and can be run using these commands:
+```
+$ cd /path/to/didery/src/didery/static/
+$ npm run-script prep-tests
+$ npm test
+```
+Running these tests prior to hosting the server helps ensure that everything in didery is working properly.
