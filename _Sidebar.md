@@ -2,6 +2,7 @@
 * ### [Getting Started](https://github.com/reputage/didery/wiki/Getting-Started)
   * [Installation](https://github.com/reputage/didery/wiki/Getting-Started#installation)
   * [Hosting](https://github.com/reputage/didery/wiki/Getting-Started#hosting-the-server)
+  * [Testing](https://github.com/reputage/didery/wiki/Getting-Started#testing)
 * ### [Public API](https://github.com/reputage/didery/wiki/Public-API)
   * [Signature Headers](https://github.com/reputage/didery/wiki/Public-API#signature-header)
   * [Replay Attacks](https://github.com/reputage/didery/wiki/Public-API#replay-attack-prevention)
