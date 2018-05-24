@@ -39,6 +39,7 @@ Starting The Server
 To start up the server on the default port 8080 simply run the command below
 
 ```
+$ cd /path/to/didery/
 $ didery
 ```
 After running the command a WSGI compatible [Valet](https://github.com/ioflo/ioflo/blob/master/ioflo/aio/http/serving.py) server will have been spun up to listen for web requests on port 8080.
