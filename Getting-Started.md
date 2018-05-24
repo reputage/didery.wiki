@@ -34,17 +34,27 @@ $ make && make check
 $ sudo make install  
 ```
 
-Hosting The Server
+Starting The Server
 ==================
-
-The didery micro web service is run via the didery daemon that is installed with the pip3 install above.
-
-To run the daemon, execute the following from the command line after first changing the -f argument to point to the appropriate location on your disk.
+To start up the server on the default port 8080 simply run the command below
 
 ```
-$ didery -f /path/to/didery/src/didery/flo/main.flo -b didery.core
+$ didery
 ```
 After running the command a WSGI compatible [Valet](https://github.com/ioflo/ioflo/blob/master/ioflo/aio/http/serving.py) server will have been spun up to listen for web requests on port 8080.
+
+You can also specify a specific port and the verbosity of the service command line output using the cli interface below.
+
+```
+Usage: didery [OPTIONS]
+
+Options:
+  -p, --port INTEGER RANGE        port number the server should listen on
+  -v, --verbose [mute|terse|concise|verbose|profuse]
+                                  verbosity level
+  --help                          Show this message and exit.
+
+```
 
 You can manage the backend from your browser by going to:
 ```
