@@ -36,15 +36,14 @@ $ sudo make install
 
 Starting The Server
 ==================
-To start up the server on the default port 8080 simply run the command below
+To start up the server simply run the command below
 
 ```
-$ cd /path/to/didery/
 $ didery
 ```
-After running the command a WSGI compatible [Valet](https://github.com/ioflo/ioflo/blob/master/ioflo/aio/http/serving.py) server will have been spun up to listen for web requests on port 8080.
+After running the command a WSGI compatible [Valet](https://github.com/ioflo/ioflo/blob/master/ioflo/aio/http/serving.py) server will have been spun up to listen for web requests.  The default port that didery will listen on is 8080.
 
-You can also specify a specific port and the verbosity of the service command line output using the cli interface below.
+The cli interface for didery has a couple options that you can see below.
 
 ```
 Usage: didery [OPTIONS]
