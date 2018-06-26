@@ -35,7 +35,7 @@ An optional *tag* name = *kind* with values *EdDSA* or *Ed25519* may be present.
 The *kind* tag field value specifies the type of signature. All signatures within the header
 must be of the same kind.
 
-The two tag field values currently supported are *did* and *signer*.
+The two tag field values currently supported are *signer* and *rotation*.
 
 The didery python library has a helper function,
 
