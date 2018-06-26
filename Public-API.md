@@ -17,7 +17,7 @@ or
 where tag is replaced with a unique string for each signature value
 ```
 
-An example is shown below where one *tag* is the string *signer* and the other *tag* is the string *current*.
+An example is shown below where one *tag* is the string *signer* and the other *tag* is the string *rotation*.
 
 ```http
 Signature: signer="Y5xTb0_jTzZYrf5SSEK2f3LSLwIwhOX7GEj6YfRWmGViKAesa08UkNWukUkPGuKuu-EAH5U-sdFPPboBAsjRBw=="; rotation="Xhh6WWGJGgjU5V-e57gj4HcJ87LLOhQr2Sqg5VToTSg-SI1W3A8lgISxOjAI5pa2qnonyz3tpGvC2cmf1VTpBg=="
