@@ -1,5 +1,5 @@
 * ### [Home](https://github.com/reputage/didery/wiki)
-* ### [Getting Started](https://github.com/reputage/didery/wiki/Getting-Started)
+* ### [Getting Started](https://github.com/reputage/didery/blob/master/readme.md)
   * [Installation](https://github.com/reputage/didery/wiki/Getting-Started#installation)
   * [Hosting](https://github.com/reputage/didery/wiki/Getting-Started#hosting-the-server)
   * [Testing](https://github.com/reputage/didery/wiki/Getting-Started#testing)
